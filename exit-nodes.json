@@ -623,6 +623,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -742,8 +743,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
-      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -751,7 +750,7 @@
     ],
     "country": "no",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "03926FC0829210CBE62C7605E8F3B2085A51BDB9",
@@ -1534,13 +1533,16 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
+      "HSDir",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "ua",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "0817BBF1C8593C0AEB1562EB175523F664F0C2DF",
@@ -3546,24 +3548,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "139C86C4C9BC94E89BAF79B15EBFDF9396DD5BB0",
-    "nickname": "Quintex67",
-    "address": "204.8.96.156:443",
-    "flags": [
-      "Exit",
-      "Fast",
-      "Guard",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": true
-  },
-  {
     "fingerprint": "13C287BA178BBA3B546C592EDCB1AF6D68EE0149",
     "nickname": "Quintex153",
     "address": "204.8.96.142:444",
@@ -4117,6 +4101,21 @@
     "country": "no",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "161B551F9076E5DE0843ECA70A48D9F44A7BB0EC",
+    "nickname": "torexitams03",
+    "address": "45.66.35.23:1984",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "nl",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "16595CA4419310ACE901AEC7AF386165A6563E5A",
@@ -5926,7 +5925,6 @@
       "Exit",
       "Fast",
       "Running",
-      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -6612,13 +6610,15 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "234F923F9A7E85D76F6C91FB7BFA941EBD820ABD",
@@ -6882,6 +6882,21 @@
     "is_guard": false
   },
   {
+    "fingerprint": "248A96B2A88A3EAB14699B9096CE6ABF77D0606A",
+    "nickname": "Illuminati",
+    "address": "87.118.110.27:443",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
+  },
+  {
     "fingerprint": "24948CF7A19D4F5A1E90EFF32003432E85859985",
     "nickname": "faboulouswatermelon",
     "address": "31.40.204.151:9001",
@@ -6958,6 +6973,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -6965,7 +6981,7 @@
     ],
     "country": "de",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "254DB1C9F2E1C7C8E71A8DA754952D94F2B004AC",
@@ -7727,6 +7743,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -8219,6 +8236,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -8226,7 +8244,7 @@
     ],
     "country": "hk",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "2CBD595E8F51D3814130241B8105FEE9E303719E",
@@ -9820,6 +9838,21 @@
     "is_guard": false
   },
   {
+    "fingerprint": "36E4BEA3E092D05DC25F4CD29A9A5C7D9D0C7571",
+    "nickname": "MarieClaude",
+    "address": "193.218.118.173:443",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "ua",
+    "is_exit": true,
+    "is_guard": false
+  },
+  {
     "fingerprint": "370BF4B9952F47B468F6B4DABB05D0EBC3F3961D",
     "nickname": "Quintex325",
     "address": "204.8.96.78:446",
@@ -9964,6 +9997,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -10095,16 +10129,15 @@
   {
     "fingerprint": "38AA2CFEB4CE391699274DEDCD8C3BA2B313CC63",
     "nickname": "Runaz4",
-    "address": "185.93.89.96:443",
+    "address": "85.155.15.220:443",
     "flags": [
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "V2Dir",
       "Valid"
     ],
-    "country": "ae",
+    "country": "vg",
     "is_exit": true,
     "is_guard": false
   },
@@ -10773,6 +10806,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -11010,6 +11044,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -11017,7 +11052,7 @@
     ],
     "country": "de",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "3F494A4333D7702787FDAED4C88AAA2B5AC1981B",
@@ -11482,24 +11517,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "4148090845752CB0A4EE2242E6C50E0A57F100A8",
-    "nickname": "Quintex266",
-    "address": "204.8.96.155:445",
-    "flags": [
-      "Exit",
-      "Fast",
-      "Guard",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": true
-  },
-  {
     "fingerprint": "415326FE73B4430E02B2C37B7EC93EE799E67A11",
     "nickname": "Quintex161",
     "address": "204.8.96.150:444",
@@ -11559,6 +11576,23 @@
       "Fast",
       "Guard",
       "HSDir",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "us",
+    "is_exit": true,
+    "is_guard": true
+  },
+  {
+    "fingerprint": "418FD0DE5E7163BF104A6B57DDEB651240F8CBC5",
+    "nickname": "Quintex221",
+    "address": "204.8.96.74:445",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -11785,6 +11819,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -11792,7 +11827,7 @@
     ],
     "country": "fr",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "42F8E7CE864478CA292E9EA05DC11481C293F8ED",
@@ -11868,6 +11903,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -11875,7 +11911,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "431F486A7263654AEBE807FE283279D1DB4EAF5E",
@@ -13201,6 +13237,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -13208,7 +13245,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "4AC415608C497E0C0F938F4669A5618E03BDDE39",
@@ -13742,7 +13779,6 @@
       "Exit",
       "Fast",
       "Guard",
-      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -14474,6 +14510,23 @@
     "is_guard": true
   },
   {
+    "fingerprint": "522A80ECA8C846F60CEE617F243E3546D5219836",
+    "nickname": "DFRI24",
+    "address": "171.25.193.25:80",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Guard",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "se",
+    "is_exit": true,
+    "is_guard": true
+  },
+  {
     "fingerprint": "523891A1F89D96364C11B819E2605324D3DD3FB5",
     "nickname": "Quintex196",
     "address": "204.8.96.185:444",
@@ -14830,20 +14883,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "5400B73D89C44B7768BD512B20F986816AC183FC",
-    "nickname": "FreedomeNode3",
-    "address": "102.135.10.34:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "sc",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "5409FECC2C4B59D4573AAE935BE31C5675E81431",
     "nickname": "marcuse6",
     "address": "178.20.55.16:19006",
@@ -15101,6 +15140,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -15108,7 +15148,7 @@
     ],
     "country": "is",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "551AF69C8955143814B01B6ED967C7A077E5319C",
@@ -15135,6 +15175,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -15855,6 +15896,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -16582,7 +16624,6 @@
       "Exit",
       "Fast",
       "Guard",
-      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -16858,6 +16899,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -17399,23 +17441,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "60D085A5B7CAEEE79D61EBF0FE5C4D7746A450F6",
-    "nickname": "perpleto9vienna",
-    "address": "83.141.81.227:443",
-    "flags": [
-      "Exit",
-      "Fast",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "at",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "60D3667F56AEC5C69CF7E8F557DB21DDF6C36060",
@@ -18751,6 +18776,23 @@
     "is_guard": true
   },
   {
+    "fingerprint": "6796E53160714D908B39BCB0058CF488FF940336",
+    "nickname": "relayonfrazUrbluu",
+    "address": "185.220.100.250:9000",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Guard",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": true
+  },
+  {
     "fingerprint": "679E157EF13D4565141243F506CC773274C1B583",
     "nickname": "BalkanShield",
     "address": "150.40.126.181:9001",
@@ -18805,6 +18847,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -18912,6 +18955,20 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "6862D8EC6F5B1472C8E7982E75FE84CEB9B9B333",
+    "nickname": "SniffNode",
+    "address": "38.180.72.186:9001",
+    "flags": [
+      "Exit",
+      "Running",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "dk",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "6878541E2613946DCE1E454369190263D473BA73",
@@ -19563,6 +19620,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -21656,7 +21714,6 @@
       "Guard",
       "Running",
       "Stable",
-      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -23006,7 +23063,7 @@
   {
     "fingerprint": "80851B33CB0C6760EE0BCF72904F429158903C77",
     "nickname": "europeantgah",
-    "address": "198.167.206.218:9001",
+    "address": "198.167.206.156:9001",
     "flags": [
       "Exit",
       "Running",
@@ -23318,16 +23375,13 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
-      "HSDir",
       "Running",
-      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "de",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "826C68B4CD2B8F55ED3ABE253FE29FBBAD28EDF6",
@@ -23351,6 +23405,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -23359,7 +23414,7 @@
     ],
     "country": "de",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "829EC1AF85B89A4CD9E10C7271FEFF19A64C4A77",
@@ -23581,6 +23636,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -23588,7 +23644,7 @@
     ],
     "country": "hk",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "834CED8A6DB537903B8BC933FE5BC8F74FED6C04",
@@ -23693,7 +23749,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -23874,13 +23929,16 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
+      "HSDir",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "84E79EF14A41D2F93BAA1930F62CADD5C5E886C1",
@@ -23896,6 +23954,23 @@
     "country": "nl",
     "is_exit": true,
     "is_guard": false
+  },
+  {
+    "fingerprint": "84EFEE9CACDCAE56AEFDB88146107BB1E8E7CCE8",
+    "nickname": "Quintex191",
+    "address": "204.8.96.180:444",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Guard",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "us",
+    "is_exit": true,
+    "is_guard": true
   },
   {
     "fingerprint": "84F062F1BBF663D4BA71861AB6AEC74933FE1C2B",
@@ -24751,7 +24826,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -24760,7 +24834,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "89B423F794A37BC46F823151B93E8628ED1B6852",
@@ -24966,6 +25040,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -25229,6 +25304,8 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -25236,7 +25313,7 @@
     ],
     "country": "se",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "8BEA7B900D482124AB2BA70BDE965425505CD8C4",
@@ -25473,6 +25550,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -25488,6 +25566,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -25865,6 +25944,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -25872,7 +25952,7 @@
     ],
     "country": "fr",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "8F1C04C57F554DBCA7E02F6BC200AA474DC833AE",
@@ -26364,20 +26444,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "92A19B8C138CB356B24B98D66788CE10BD23813A",
-    "nickname": "Unnamed",
-    "address": "38.180.72.186:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "dk",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "92A36F993AB879FBCA1A75A839F17724B7D081FE",
     "nickname": "CavEmpt",
     "address": "92.118.39.123:9001",
@@ -26520,13 +26586,15 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "932EA340332122A58A65281894CA935E9BD10B6E",
@@ -26592,23 +26660,6 @@
       "Valid"
     ],
     "country": "ro",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "936AAC50D69C9A3E3B37BA258156547F000C8D9D",
-    "nickname": "okade",
-    "address": "94.16.115.121:9001",
-    "flags": [
-      "Exit",
-      "Fast",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "de",
     "is_exit": true,
     "is_guard": false
   },
@@ -27355,8 +27406,6 @@
     "address": "136.244.111.163:443",
     "flags": [
       "Exit",
-      "Fast",
-      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -27857,6 +27906,7 @@
     "address": "108.61.189.136:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "Stable",
       "V2Dir",
@@ -29247,7 +29297,6 @@
       "Exit",
       "Fast",
       "Guard",
-      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -29265,7 +29314,6 @@
       "Exit",
       "Fast",
       "Guard",
-      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -29383,13 +29431,15 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "lu",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "A0EDD955C4644C28394B6CB8EEE36355A7F2FC85",
@@ -36001,6 +36051,23 @@
     "is_guard": true
   },
   {
+    "fingerprint": "C9BB07B6002AB45D306358EE9E265C1C34BA2225",
+    "nickname": "Quintex532",
+    "address": "204.8.96.112:448",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Guard",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "us",
+    "is_exit": true,
+    "is_guard": true
+  },
+  {
     "fingerprint": "CA0AF0AB03DD75E83FC9344566989642E3D5E433",
     "nickname": "jetplume36",
     "address": "195.88.74.206:443",
@@ -36323,6 +36390,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -36818,7 +36886,6 @@
       "Exit",
       "Fast",
       "Guard",
-      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -37293,24 +37360,6 @@
       "Valid"
     ],
     "country": "fr",
-    "is_exit": true,
-    "is_guard": true
-  },
-  {
-    "fingerprint": "CFB07410C501262C4828760AB5F7D907AD88D5ED",
-    "nickname": "Quintex548",
-    "address": "204.8.96.71:448",
-    "flags": [
-      "Exit",
-      "Fast",
-      "Guard",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": true
   },
@@ -38959,6 +39008,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -38966,7 +39016,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "D8B9AE2CCFAF30A7974AAEB9B3FEAF035B070D81",
@@ -39247,13 +39297,15 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "fr",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "DA439882CED0AEE8AF5ED2C5B6D9603681C28E23",
@@ -40020,6 +40072,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -40713,6 +40766,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -40721,7 +40775,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "E29D459210EF256CF23CF87D59768C977CB75798",
@@ -41251,6 +41305,21 @@
     "is_guard": true
   },
   {
+    "fingerprint": "E4B788EAEECFD03F18CFC7EDF63D5F7BF3365D3D",
+    "nickname": "torexitams06",
+    "address": "45.66.35.26:1984",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "nl",
+    "is_exit": true,
+    "is_guard": false
+  },
+  {
     "fingerprint": "E4E020BA9997BABF11CC0E44F62BAAA86E98FB73",
     "nickname": "NTH12R5",
     "address": "192.42.116.12:9004",
@@ -41599,6 +41668,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -41606,7 +41676,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "E6B0B9A76DDC86CF0C7D1D519C7F29445647EB25",
@@ -41774,6 +41844,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -43029,22 +43100,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "EE2377C0BB60991A5BA69797938AAB1BA929F2E3",
-    "nickname": "Quetzalcoatl",
-    "address": "89.58.41.156:8430",
-    "flags": [
-      "Exit",
-      "Fast",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "de",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "EE3E4664516667A4A94D797182C1BF57962076F9",
     "nickname": "HYDRA13",
     "address": "192.42.116.43:9006",
@@ -43394,6 +43449,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "Valid"
     ],
     "country": "de",
@@ -44094,6 +44150,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -45343,13 +45400,15 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "de",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "FB3797AD40E5557003E27377A10DFEE275925238",
@@ -45563,6 +45622,23 @@
     "is_guard": true
   },
   {
+    "fingerprint": "FC4BCA92B699D65A3BCB8D31019F0AEDF74A78D3",
+    "nickname": "Quintex110",
+    "address": "204.8.96.100:444",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Guard",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "us",
+    "is_exit": true,
+    "is_guard": true
+  },
+  {
     "fingerprint": "FC54FCEA028D7F5ED41B95F318EE9E6A33B06622",
     "nickname": "Quintex203",
     "address": "204.8.96.119:445",
@@ -45763,6 +45839,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -45771,7 +45848,7 @@
     ],
     "country": "de",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "FDD1EFB7055EAF6C4F21143874BF73D8E4255CC2",
