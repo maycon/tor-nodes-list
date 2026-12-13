@@ -273,6 +273,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -281,7 +282,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "00DCAEAE3E54C32809E7F7CC4BF2A6FC68FC552F",
@@ -392,6 +393,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -608,7 +610,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -617,7 +618,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "02B720CF9DC40CAFBADE935E71B098713B1BE182",
@@ -737,20 +738,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "03657AF6E98FEEED7DCBF92A2E24E2F477697A8D",
-    "nickname": "tor107163200192",
-    "address": "107.163.200.192:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "03663A58EB7D30BEF0A724337E944BA81A50F258",
@@ -1008,34 +995,6 @@
     "country": "de",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "04C2CDAA44FEC6C9834A6AAB978C824C3B196BD6",
-    "nickname": "tor107163200100",
-    "address": "107.163.200.100:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "04CD8DF1ED10AE5425F43302A96C3A55E84342A3",
-    "nickname": "tor107163200138",
-    "address": "107.163.200.138:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "04D50494BD2E4B3913489062303442BC9D5CC0C7",
@@ -1303,7 +1262,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -1329,20 +1287,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "06DF5E651493E0844C506CDEDB0385B67E01E895",
-    "nickname": "tor107163200224",
-    "address": "107.163.200.224:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "06E57B8E36BE176A70818006D343CE0297F36F4D",
     "nickname": "UnredactedWilkinson",
     "address": "23.191.200.120:443",
@@ -1350,7 +1294,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -1445,20 +1388,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "070F27FF1F12ACCE78D46789528AAAEBB0862549",
-    "nickname": "tor107163200245",
-    "address": "107.163.200.245:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "071B4087358344D5045237655632674124308C2A",
     "nickname": "DFRI161",
     "address": "171.25.193.25:81",
@@ -1551,20 +1480,6 @@
       "Valid"
     ],
     "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "0794CEA66822B00CDABDFE60C31D2A4E9F139C90",
-    "nickname": "tor10716320051",
-    "address": "107.163.200.51:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -1695,20 +1610,6 @@
     "country": "nl",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "08317DBD219286A2CE5F013B2BA6432071FE8086",
-    "nickname": "tor10716320099",
-    "address": "107.163.200.99:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "08394C4873C8A71BE9F53593F9B4AD694BFCDB90",
@@ -2072,7 +1973,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -2326,20 +2226,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "0BC7A804939D856F526A3626AE01908AF9F9D68B",
-    "nickname": "tor107163200119",
-    "address": "107.163.200.119:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "0BC8BA32CC3CB0F598E0C92778F7C0946DFBCE91",
@@ -2606,35 +2492,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "0D9C0A3DCBF188F3CC364937EE2C16BAEFAA83AE",
-    "nickname": "MariePascal",
-    "address": "103.164.54.199:443",
-    "flags": [
-      "Exit",
-      "Fast",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "sg",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "0DAA3018D01A9792F5E778457250D7476FAE8834",
-    "nickname": "tor10716320073",
-    "address": "107.163.200.73:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "0DB8AE3770479D1912A0CB2E2DD995FCBBE3E2B6",
     "nickname": "UnredactedFleischn",
     "address": "23.191.200.72:443",
@@ -2642,7 +2499,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -2693,7 +2549,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -2736,6 +2591,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -2744,7 +2600,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "0E26A1EB78EAD6D5F549B0B90609A3BCB1193959",
@@ -2808,7 +2664,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -2861,20 +2716,6 @@
     "country": "ua",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "0E96EE49F0F9C57A21C55EBCB4B3C2E698AC9F65",
-    "nickname": "tor107163200135",
-    "address": "107.163.200.135:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "0EA8B1B493F25E6CB02EEAEA961427C5C40B7BFB",
@@ -3007,7 +2848,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -3162,6 +3002,7 @@
     "address": "156.229.120.187:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -3337,20 +3178,6 @@
     "country": "de",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "10AE4D8915AF194BB89D9944D8225232C0F161CD",
-    "nickname": "tor107163200174",
-    "address": "107.163.200.174:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "10B689D11CDCB8EB74BF394880508C975058C608",
@@ -3543,13 +3370,15 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "11C7F8EEEE7445618DD7DE562F7D1218B5DB4B2E",
@@ -3943,20 +3772,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "141C3FABB2F0C6D9FCF0F2C7B3394C8694D454CB",
-    "nickname": "tor107163200112",
-    "address": "107.163.200.112:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "1437808AD400AFD9AAC0B87D80AA7EAEF23E6FE7",
     "nickname": "DFRI77",
     "address": "171.25.193.39:444",
@@ -4012,7 +3827,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -4111,6 +3925,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -4128,21 +3943,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "14C5339F8191C13147312E03B85E1FBF47C64F03",
-    "nickname": "tor107163200128",
-    "address": "107.163.200.128:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -4242,7 +4042,6 @@
     "address": "77.81.247.72:993",
     "flags": [
       "Exit",
-      "Fast",
       "Running",
       "Stable",
       "V2Dir",
@@ -4346,6 +4145,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -4354,7 +4154,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "157D3BB79D08BC669BFF745A1E01825F6E3C87BA",
@@ -4543,7 +4343,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -4602,20 +4401,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "1759783FBE7CC4AB1CF034EC195B4F4EFB682DD3",
-    "nickname": "tor107163200190",
-    "address": "107.163.200.190:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "175D823779FBA9B6CCF1A1001FD19456073D60AF",
     "nickname": "Slumlord",
     "address": "93.99.104.18:9001",
@@ -4662,20 +4447,6 @@
       "Valid"
     ],
     "country": "de",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "17A5F541E4510CFC8FA405BDFF737547DB31EEDC",
-    "nickname": "tor107163200130",
-    "address": "107.163.200.130:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -4911,20 +4682,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "19102DE86779CE1C93EAA4942AFDE4707CA0E03E",
-    "nickname": "tor107163200103",
-    "address": "107.163.200.103:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "192F53801D59AD6A13E5ACC446FA7FADEF8C7EC4",
     "nickname": "Quetzalcoatl",
     "address": "185.244.192.184:9100",
@@ -4950,7 +4707,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -4964,7 +4720,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -4972,20 +4727,6 @@
       "Valid"
     ],
     "country": "de",
-    "is_exit": true,
-    "is_guard": true
-  },
-  {
-    "fingerprint": "1967B9A47E9BE4843D21B0DA6965B4985A24A039",
-    "nickname": "tor10716320030",
-    "address": "107.163.200.30:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -5371,20 +5112,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "1B4B5197E904D5605405D3FCF83F8343D46D9EBD",
-    "nickname": "tor10716320065",
-    "address": "107.163.200.65:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "1B757597C05680425CC87B8E944F0A61E8EC731E",
     "nickname": "tanja",
     "address": "193.36.132.21:443",
@@ -5442,7 +5169,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -5526,7 +5252,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -5785,6 +5510,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -5975,20 +5701,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "1E3F0C51F66B3C4208FAE332C3334332714E21A3",
-    "nickname": "tor107163200134",
-    "address": "107.163.200.134:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "1E46CD6F8734C1BEF4BF942B0017F33AC84D8685",
@@ -6256,6 +5968,7 @@
     "address": "156.229.120.82:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -6457,7 +6170,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -6472,7 +6184,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -6514,20 +6225,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "208D24F9B9F3D64A65EE40A78FF657B198FCD6B4",
-    "nickname": "tor107163200242",
-    "address": "107.163.200.242:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "20A8BC8EE8125FE6852C85FD2438CAE1482694FA",
@@ -6819,21 +6516,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "220601107F913AE7FE466A166FB8BA5BD5E5E0BC",
-    "nickname": "tor10716320035",
-    "address": "107.163.200.35:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -7025,20 +6707,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "22BFED06B9C0DCDF7A637864DD7768E81233FA00",
-    "nickname": "tor107163200222",
-    "address": "107.163.200.222:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "22CDC8DE6BE8A6E6ED4A9FADF66740B8F1A29DE0",
     "nickname": "relayon0134",
     "address": "185.220.101.134:10134",
@@ -7059,6 +6727,7 @@
     "address": "156.229.120.41:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -7285,20 +6954,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "24247D9C6A40C40451BBD8E7C58CD3BFCC35F019",
-    "nickname": "tor107163200228",
-    "address": "107.163.200.228:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "24541A1644909D2AB89B217AD12817D727C88524",
     "nickname": "NTH102R6",
     "address": "192.42.116.102:9005",
@@ -7339,7 +6994,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -7580,20 +7234,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "25C0C2685FC83D0F6540F433C595DDECDC908BD3",
-    "nickname": "tor1071632007",
-    "address": "107.163.200.7:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "25DC6C91FBE77641139F1F2ED9AA1550CF9B59EB",
     "nickname": "prsv",
     "address": "147.90.235.226:9200",
@@ -7658,20 +7298,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "2653C2D4DAD2C657159403EE0E81C9D7C8E39BE0",
-    "nickname": "tor107163200226",
-    "address": "107.163.200.226:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "2673930A22C0AEDF3FBE2C1416530A1378E6CA0E",
@@ -8121,20 +7747,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "289C2CEA491C91FA145C71C10E3B3754EB41A98A",
-    "nickname": "tor10716320038",
-    "address": "107.163.200.38:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "28BD5ED675AB57D37A1C09859E9C3447F2906CDF",
     "nickname": "Quintex556",
     "address": "204.8.96.145:448",
@@ -8160,7 +7772,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -8359,20 +7970,6 @@
       "Valid"
     ],
     "country": "hu",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "2A15D83D7312E9785A5D6414CD7B70F28D4F595C",
-    "nickname": "tor107163200171",
-    "address": "107.163.200.171:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -8622,7 +8219,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -8630,7 +8226,7 @@
     ],
     "country": "ch",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "2B560B39202BAA6E6BF24A3941DF4D2BF3D33740",
@@ -8681,20 +8277,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "2B8A178B82D7198C90149A5286A9E80CA62594EA",
-    "nickname": "tor10716320036",
-    "address": "107.163.200.36:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "2B9121BA18DF8A0F9A0057A9066F8122F459F8CF",
     "nickname": "goodman",
     "address": "23.129.64.138:443",
@@ -8733,6 +8315,7 @@
     "address": "156.229.120.238:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -8794,7 +8377,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -8962,6 +8544,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -8970,7 +8553,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "2D1C150271D748B14DC81FD5AA7C4031548CEADB",
@@ -9327,7 +8910,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -9391,7 +8973,6 @@
     "address": "194.53.137.102:9001",
     "flags": [
       "Exit",
-      "Fast",
       "Running",
       "Stable",
       "Valid"
@@ -9555,6 +9136,7 @@
     "address": "5.135.253.48:8443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -9641,20 +9223,6 @@
       "Valid"
     ],
     "country": "at",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "3052C407248F6918943FE6C77E56BAEFBE870E8E",
-    "nickname": "tor10716320096",
-    "address": "107.163.200.96:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -9777,20 +9345,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "30F2F97EF898C467EAB8EC7FBD28A609F3EA973B",
-    "nickname": "tor10716320026",
-    "address": "107.163.200.26:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "31075CABF654E20DE13C78ED4DADCC515631C29D",
@@ -10021,20 +9575,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "32524DEF25DD101FF9B00778B57FA6AE25850109",
-    "nickname": "tor107163200181",
-    "address": "107.163.200.181:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "3268B4C7DC8D31C30FF14480409DD6D6B0702C9E",
     "nickname": "Quintex75",
     "address": "204.8.96.164:443",
@@ -10069,20 +9609,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "327C7A80AAE0BD7316046004FE58E7C71F8823B0",
-    "nickname": "tor107163200246",
-    "address": "107.163.200.246:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "328634571B825DF3A5EFB62FB37FA4FFB48A1DC7",
@@ -10375,6 +9901,7 @@
     "address": "156.229.120.117:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -10432,20 +9959,6 @@
       "Valid"
     ],
     "country": "tw",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "354CBD0CA92AB86E6A6CDF4B61836BBC4689BA3B",
-    "nickname": "tor107163200187",
-    "address": "107.163.200.187:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -10730,7 +10243,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -10806,34 +10318,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "37D126FF2DB73D6BB34FAE0186F5DEC132535335",
-    "nickname": "tor10716320084",
-    "address": "107.163.200.84:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "37E6D0E056AAD0584BB0D9375B20E6EF7757E8B8",
-    "nickname": "tor107163200113",
-    "address": "107.163.200.113:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "3809938D5786CD2886C856578316AE3FF62FCCBD",
     "nickname": "eo215",
     "address": "23.129.64.215:443",
@@ -10903,20 +10387,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "386AB987D78003A22E38743AFB9D6BDFB0878205",
-    "nickname": "tor107163200175",
-    "address": "107.163.200.175:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "3877B02338ADF1093F58E2DBAA6AEE29D92DE4BA",
@@ -11094,6 +10564,7 @@
     "address": "156.229.120.221:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -11113,20 +10584,6 @@
       "Valid"
     ],
     "country": "ro",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "3A1288D31A398F9D4E056A7DE9431EDEA3FCF5F1",
-    "nickname": "tor10716320093",
-    "address": "107.163.200.93:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -11171,7 +10628,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -11385,20 +10841,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "3B901C474B72A005D22FAE903F90A835F6193DE8",
-    "nickname": "tor107163200209",
-    "address": "107.163.200.209:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "3BE447229A81739AC2CD4D97287ADA3A7B4A6548",
     "nickname": "WrxNL7",
     "address": "45.141.117.217:9001",
@@ -11431,20 +10873,6 @@
     "country": "nl",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "3C4AA7437A5BA28B125454C2E35911346E23E65A",
-    "nickname": "tor10716320086",
-    "address": "107.163.200.86:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "3C69CABFB4C1827E83769402EBC9885F3F8F4BF1",
@@ -11571,7 +10999,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -11599,6 +11026,7 @@
     "address": "156.229.120.231:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -11615,7 +11043,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -11847,20 +11274,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "3EAEE8836FC2C98890AC82A436FDFC09137B5792",
-    "nickname": "tor107163200115",
-    "address": "107.163.200.115:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "3ED469AAE8AA22C7DC46916181E27CB5880442CF",
     "nickname": "Quintex273",
     "address": "204.8.96.162:445",
@@ -11894,20 +11307,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "3F07179E4BA5A2A3217723D76175EFB9F788D835",
-    "nickname": "tor107163200147",
-    "address": "107.163.200.147:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "3F1D7AC18431B4C2BB34D28F19B077C0892B1A2A",
     "nickname": "Quetzalcoatl",
     "address": "91.132.144.59:9100",
@@ -11924,20 +11323,6 @@
     "country": "de",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "3F23805CAADA3B18E918E73E4366B52F63CC8C53",
-    "nickname": "tor10716320042",
-    "address": "107.163.200.42:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "3F494A4333D7702787FDAED4C88AAA2B5AC1981B",
@@ -12101,20 +11486,6 @@
       "Valid"
     ],
     "country": "se",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "4031BF3AF28550EBC15BF6B8F5DCD73E92FC9B71",
-    "nickname": "tor10716320027",
-    "address": "107.163.200.27:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -12434,7 +11805,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -12710,34 +12080,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "42832CF79253CACC939DA2FE74EAB0D6DDA290F3",
-    "nickname": "tor10716320080",
-    "address": "107.163.200.80:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "428EE01A46486BDB09104BAA8CB8F155C297AB1E",
-    "nickname": "tor10716320072",
-    "address": "107.163.200.72:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "42A05472952923D70DA57D7FA6E8504B124703A0",
     "nickname": "UnredactedUFO",
     "address": "23.191.200.27:443",
@@ -12745,7 +12087,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -12979,20 +12320,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "4379875BA266DA4A2EAF49FBDDFDE2BF26E52748",
-    "nickname": "tor107163200247",
-    "address": "107.163.200.247:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "437AF9D5D225C74D4A16DB1E1684322BE608BE2E",
@@ -13262,20 +12589,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "44EEA429832108F4637F3F121143D3E3FEB2E47C",
-    "nickname": "tor10716320015",
-    "address": "107.163.200.15:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "44FBF6F308EDDEC19A7F00F13869652A59255757",
     "nickname": "NTH61R8",
     "address": "192.42.116.61:9007",
@@ -13352,7 +12665,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -13499,7 +12811,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -13523,20 +12834,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "45F1486B82A77D45665C1B9DFB7BEF042760FAA8",
-    "nickname": "tor107163200131",
-    "address": "107.163.200.131:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "45F1CEF227428BA6AAD477879174491E28CC2DD8",
@@ -13705,20 +13002,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "46FA62E2C1B024CF5A19019A555D2DE7FE8E5643",
-    "nickname": "tor107163200117",
-    "address": "107.163.200.117:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "470B54F5AA28A0E0310B8B8DA36B33CDB851ECD7",
     "nickname": "NTH96R4",
     "address": "192.42.116.96:9003",
@@ -13764,20 +13047,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "47506D2AD73BE23F042B1F855128AF5C72B6A349",
-    "nickname": "tor107163200167",
-    "address": "107.163.200.167:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "4752E44784AF9420275F95E75A87BB219F11ED23",
     "nickname": "UnredactedChambers",
     "address": "23.191.200.104:443",
@@ -13785,7 +13054,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -13826,20 +13094,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "47927D691AC55EF9EB9E73055D8D2DD24022FCD4",
-    "nickname": "tor107163200253",
-    "address": "107.163.200.253:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "47B3054618ACBF05FF9F6BE4DCDBE7960D0F6A3C",
@@ -13987,20 +13241,6 @@
       "Valid"
     ],
     "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "48858A2062449CDEA837B5329A34D8D7F576F1CD",
-    "nickname": "tor107163200218",
-    "address": "107.163.200.218:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -14159,20 +13399,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "49846D2F20697DC1FE45BD3CFCE48108429AB155",
-    "nickname": "tor10716320095",
-    "address": "107.163.200.95:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "498F3A02DC55C213ACD7EABD25E08C6146D75F52",
     "nickname": "DFRI15",
     "address": "171.25.193.77:443",
@@ -14184,20 +13410,6 @@
       "Valid"
     ],
     "country": "se",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "499A194EBDE032A03B7E57D4FE8200A7C9C0EA57",
-    "nickname": "tor10716320067",
-    "address": "107.163.200.67:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -14231,20 +13443,6 @@
       "Valid"
     ],
     "country": "de",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "49D237DC91F5E4A56BCE21DDAC4218B091DA3E35",
-    "nickname": "tor107163200237",
-    "address": "107.163.200.237:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -14297,20 +13495,6 @@
     "country": "de",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "4A19BA9E5FA06686BE33FECCEB32753EAFA2B962",
-    "nickname": "tor107163200205",
-    "address": "107.163.200.205:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "4A39E7D2C121F664CFD9B5DF80CE9E70BB8B3C16",
@@ -14425,7 +13609,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -14464,20 +13647,6 @@
     "country": "de",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "4B17C7D255D629457428B8EA25DA46D278EBA94B",
-    "nickname": "tor107163200126",
-    "address": "107.163.200.126:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "4B61EC04E1797D8688475BD24EDA450914497D84",
@@ -14689,7 +13858,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -14806,6 +13974,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -14865,20 +14034,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "4E39CDC18A92B085DDD36C95BBB6082194575042",
-    "nickname": "tor107163200193",
-    "address": "107.163.200.193:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "4E8A38AA1D299773B0CE654C310D4B052DFE662B",
@@ -15144,20 +14299,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "4FD7D08C4642C09F23A258913816F4E60764E202",
-    "nickname": "tor107163200111",
-    "address": "107.163.200.111:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "4FE038C29B3BC642DAB041F7F349F08D45624F2C",
     "nickname": "flokinet2n5",
     "address": "185.246.188.74:448",
@@ -15364,20 +14505,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "50AB66CCEE8AAE1364AC2DF3C2FC133F6E794CA2",
-    "nickname": "tor107163200199",
-    "address": "107.163.200.199:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "50B4806CC82DF25A97323A9798A0D973523ACF10",
     "nickname": "Aardwolf3",
     "address": "81.172.149.212:9003",
@@ -15538,7 +14665,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -15553,21 +14679,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "514F0EB4D6B4ECCAF59DC1D9B0808E7C5983F01C",
-    "nickname": "tor10716320024",
-    "address": "107.163.200.24:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -15581,13 +14692,15 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "516D87AA2A77A36611D977D52BAF744955A63532",
@@ -15781,20 +14894,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "5268ECC87728599753FB5C002560565A6F2FBD5B",
-    "nickname": "tor10716320078",
-    "address": "107.163.200.78:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "5277852F74A6ED513255FC77BEECB41391966B89",
     "nickname": "NTH97R2",
     "address": "192.42.116.97:9001",
@@ -15826,20 +14925,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "529CCB997C125B0121E658C70F9168DC3DA84576",
-    "nickname": "tor10716320040",
-    "address": "107.163.200.40:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "52A82E27619718813E1A35E9CA7B6C10C156B1E7",
@@ -16110,7 +15195,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -16175,7 +15259,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -16184,7 +15267,7 @@
     ],
     "country": "au",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "542F853D76D7194A73F1C764013671835A88F681",
@@ -16558,20 +15641,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "55742E093DD845E7F6761B62B0B4CCC5C722D266",
-    "nickname": "tor107163200235",
-    "address": "107.163.200.235:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "559D41FC8551439CD563657D69E203FF656962A5",
     "nickname": "relayon0129",
     "address": "185.220.101.129:10129",
@@ -16790,20 +15859,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "576F82A0D6C1134DDDB49AF4A420A2B613551F1A",
-    "nickname": "tor10716320075",
-    "address": "107.163.200.75:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "577314A6CDF478E61C86085BFDAA05A1A8247CCC",
     "nickname": "Europa",
     "address": "193.218.118.85:443",
@@ -16855,20 +15910,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "579260078BB56DAE6423FD3FF9BDEA3E33405526",
-    "nickname": "tor107163200124",
-    "address": "107.163.200.124:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "5796FE1EB5744EB363FDB499FFBC2F7933C0CA4A",
     "nickname": "dotsrcExit4",
     "address": "185.129.61.4:443",
@@ -16885,20 +15926,6 @@
     "country": "dk",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "57A2DA0B4E45649E61228753E543BE59E2D27108",
-    "nickname": "tor10716320049",
-    "address": "107.163.200.49:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "57AA63FBC1776C286ABE6D60768CD8236B3BFA46",
@@ -16952,6 +15979,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -16960,7 +15988,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "580338D85BCDA46883A765196CAC3CFFBC3A1B7E",
@@ -17006,7 +16034,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -17021,7 +16048,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "ro",
@@ -17048,6 +16074,7 @@
     "address": "156.229.120.49:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -17082,6 +16109,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -17311,25 +16339,12 @@
     "is_guard": true
   },
   {
-    "fingerprint": "599C890B1B22F6BEC7A9C61758D9B82D73F9240B",
-    "nickname": "tor107163200180",
-    "address": "107.163.200.180:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "59A1630552413CE3A0FF5C882756EECB17994EFC",
     "nickname": "NetExit29",
     "address": "156.229.120.242:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -17427,7 +16442,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -17486,20 +16500,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "5A5537D5C0337432BA3B4FF5F6A954034A7DADC7",
-    "nickname": "tor10716320059",
-    "address": "107.163.200.59:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "5A6976353F19DAB6EB63A2CB95C00039B7D4064A",
@@ -17646,7 +16646,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -17730,7 +16729,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -17829,7 +16827,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -17906,20 +16903,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "5C4927B3F5BE7CF3DC453DF583CCE1E46C702053",
-    "nickname": "tor107163200148",
-    "address": "107.163.200.148:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "5C4E95506C80427E906E4CD3FC67AFDCD9EC104B",
     "nickname": "UnredactedChina",
     "address": "23.191.200.15:443",
@@ -17927,7 +16910,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -17999,20 +16981,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "5CAAC542317D0F836A33C44435A498EF0284DFB2",
-    "nickname": "tor107163200189",
-    "address": "107.163.200.189:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "5CBD30A05043C75294CA0715034FD19F6E1933E7",
@@ -18313,6 +17281,7 @@
     "address": "62.83.158.107:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -18345,6 +17314,7 @@
     "address": "156.229.120.26:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -18361,7 +17331,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -18391,7 +17360,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -18638,20 +17606,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "5F75EEDDDF9431C9031DC06753ECD25C27B9BACC",
-    "nickname": "tor10716320068",
-    "address": "107.163.200.68:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "5F875CFB7E2ED0D24E85A5A8B8904A3650AB1ED8",
     "nickname": "vandergriff",
     "address": "185.100.85.132:443",
@@ -18711,23 +17665,6 @@
       "Fast",
       "Running",
       "Stable",
-      "Valid"
-    ],
-    "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "5FD75011744B0C27A1CF5FA26EE9B7B6C5A284D2",
-    "nickname": "torexitams05",
-    "address": "45.66.35.25:1984",
-    "flags": [
-      "Exit",
-      "Fast",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
       "Valid"
     ],
     "country": "nl",
@@ -19269,20 +18206,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "62B625175F46CC7F2F77DB4F71FD0D6D9DA73D1D",
-    "nickname": "tor10716320028",
-    "address": "107.163.200.28:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "62C4EE160151D394CEB0EC427A016301E32E1239",
     "nickname": "Quintex130",
     "address": "204.8.96.83:444",
@@ -19415,7 +18338,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -19472,20 +18394,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "63DA4A06C9B0313684CD580117CC8CDD0E691707",
-    "nickname": "tor107163200150",
-    "address": "107.163.200.150:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "63EAB2605205C4FC6AC4633ABBB934F2B6F54CF0",
@@ -19602,20 +18510,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "645AAD4B7FB3EBDC49764C405BAFF50A707889E0",
-    "nickname": "tor10716320044",
-    "address": "107.163.200.44:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "6460377180183CB0AE9118DED40FADACCA706A47",
     "nickname": "NTH145R6",
     "address": "192.42.116.145:9005",
@@ -19671,21 +18565,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "64B3ED38CE11595E8B76197B4588812811B14AE7",
-    "nickname": "tor10716320023",
-    "address": "107.163.200.23:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -19839,34 +18718,6 @@
       "Valid"
     ],
     "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "65764AF1C4FD051E6E1A35A596069E16FA9CA5DC",
-    "nickname": "tor107163200153",
-    "address": "107.163.200.153:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "657ACA79EF773FA262C1D08EB551E63459D081D0",
-    "nickname": "tor10716320057",
-    "address": "107.163.200.57:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -20119,20 +18970,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "667ED27D956CD49FD2968F037BD3B711FB22FBE2",
-    "nickname": "tor10716320054",
-    "address": "107.163.200.54:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "66A85565886EB60A4CB94FFF90BDC9F2470E5279",
     "nickname": "Quintex546",
     "address": "204.8.96.69:448",
@@ -20247,20 +19084,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "66E5FCD8E0970B8C96B578382A2EF02A641D5C3B",
-    "nickname": "tor10716320064",
-    "address": "107.163.200.64:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "66F1E68A824ED00424A3BB84CFC3604F497CABAD",
@@ -20789,6 +19612,7 @@
     "address": "5.196.129.56:8443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -20831,20 +19655,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "6AFAFF466F7BF61C6496D2E05AECD6B0E4DE1EB7",
-    "nickname": "UnredactedChonk",
-    "address": "23.191.200.19:443",
-    "flags": [
-      "Exit",
-      "Fast",
-      "Running",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "6B07FCFDF7A58A1A6D980CEB0906FA3424031C62",
@@ -21020,7 +19830,6 @@
     "address": "194.53.137.156:9002",
     "flags": [
       "Exit",
-      "Fast",
       "Running",
       "Stable",
       "V2Dir",
@@ -21132,20 +19941,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "6C597D39C3CAFDF7333940A31C69CA2A5A17DAA7",
-    "nickname": "tor107163200206",
-    "address": "107.163.200.206:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "6C631A98BE997E15B2F72D1097E34CDC523827EC",
     "nickname": "NTH17R7",
     "address": "192.42.116.17:9006",
@@ -21198,21 +19993,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "6CAD5721ABB7985D85F91BFEE13138B9DB25F5A2",
-    "nickname": "tor10716320074",
-    "address": "107.163.200.74:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -21371,34 +20151,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "6DE7BA3E2A72CF8056E99CA32EBDBFEFC4E737EE",
-    "nickname": "tor107163200136",
-    "address": "107.163.200.136:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "6DEA77320AE39CA1C657E2A17E299306747DF6A1",
-    "nickname": "tor107163200233",
-    "address": "107.163.200.233:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "6DF82B6012818A051589C061AFBA353EF10FB87B",
     "nickname": "plasterparis",
     "address": "103.146.203.11:443",
@@ -21507,6 +20259,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -21515,7 +20268,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "6EA31EFB6A1A9F4EB0FE35F7158CFB7B0B707F4D",
@@ -21525,7 +20278,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -21566,34 +20318,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "6F0456D138B135C457F98FDF2FA71886C625B485",
-    "nickname": "tor10716320045",
-    "address": "107.163.200.45:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "6F1DC9523C6A67AB85662266606E7CCEFEDAD870",
-    "nickname": "tor10716320076",
-    "address": "107.163.200.76:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "6F204BA21C4F13A70200F7C3FC8586A6575F7B32",
     "nickname": "Quintex226",
     "address": "204.8.96.79:445",
@@ -21621,20 +20345,6 @@
       "Valid"
     ],
     "country": "se",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "6F488FDF6419F31804E1A0696473CA961281953E",
-    "nickname": "tor107163200203",
-    "address": "107.163.200.203:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -21891,34 +20601,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "70A8543334C3C0913ED45F36EF8B6EAB9A41736D",
-    "nickname": "tor107163200132",
-    "address": "107.163.200.132:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "70CE81FBADAABBC009E5E63F3B5A0DBAE3776D6A",
-    "nickname": "tor107163200198",
-    "address": "107.163.200.198:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "70D91A499B790E9FA7F55FFEE7E4785B26FF6434",
     "nickname": "Quintex379",
     "address": "204.8.96.168:446",
@@ -21985,20 +20667,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "7129A989CFDCD4AB3283AAD9CABDD83EA4C711E9",
-    "nickname": "tor1071632006",
-    "address": "107.163.200.6:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "713BC435A7128ADA6D3947CDA2425628E63ABD23",
     "nickname": "Quintex544",
     "address": "204.8.96.67:448",
@@ -22051,20 +20719,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "71645D981E9F0ACAB2ED0AFDC8E2605C7956C2DA",
-    "nickname": "tor107163200194",
-    "address": "107.163.200.194:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "7171E4CC25AD8AA0623A2BA1FCDA630396DCFACC",
@@ -22142,7 +20796,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -22302,20 +20955,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "72D6588F513CE86FD90BA8B3B6F1B2FFEDF65F15",
-    "nickname": "tor383417561",
-    "address": "38.34.175.61:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "72DA9962CB0E5EB7A7C50AAA0F0EF797B8A53D83",
     "nickname": "TheStorm",
     "address": "37.228.129.128:443",
@@ -22470,20 +21109,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "7318AFD47EF941C991F92083F6D7D6284A012137",
-    "nickname": "tor107163200163",
-    "address": "107.163.200.163:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "732039D35B9EB80CABBFEA24FDBD3904CB739877",
     "nickname": "DFRI64",
     "address": "171.25.193.37:80",
@@ -22509,6 +21134,21 @@
       "Running",
       "Stable",
       "V2Dir",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
+  },
+  {
+    "fingerprint": "73628BEE346E50C3A60ECFF30A35D4452D1D074A",
+    "nickname": "artikel10ber37",
+    "address": "185.220.101.10:9001",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
       "Valid"
     ],
     "country": "de",
@@ -22551,6 +21191,7 @@
     "address": "156.229.120.119:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -22648,6 +21289,7 @@
     "address": "156.229.120.229:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -22668,20 +21310,6 @@
       "Valid"
     ],
     "country": "de",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "7403CF39F82254886FF64499D48BAEDD0B4F19A2",
-    "nickname": "tor107163200168",
-    "address": "107.163.200.168:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -23138,20 +21766,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "7693532E9EB10319AA9D8923B4F3DDEB7302EF23",
-    "nickname": "tor10716320069",
-    "address": "107.163.200.69:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "76C9FBB8BFFF346326339FEFA2AC6DF96EB47D13",
     "nickname": "relayon0190",
     "address": "185.220.101.190:10190",
@@ -23285,7 +21899,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -23322,20 +21935,6 @@
       "Valid"
     ],
     "country": "de",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "7790DD12F2C70F186EFD4243B9B3B874A3CC9EF2",
-    "nickname": "tor107163200178",
-    "address": "107.163.200.178:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -23867,7 +22466,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -23948,7 +22546,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -23979,6 +22576,7 @@
     "address": "156.229.120.24:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -24422,6 +23020,21 @@
     "is_guard": false
   },
   {
+    "fingerprint": "7D96BEE83A079254660CFCE4A58D25D034B2B19A",
+    "nickname": "ninjaturtle",
+    "address": "178.162.175.5:443",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "nl",
+    "is_exit": true,
+    "is_guard": false
+  },
+  {
     "fingerprint": "7D975EF026FB84FB87D377B9E905A51E1B16E8EA",
     "nickname": "Resilient",
     "address": "193.218.118.137:443",
@@ -24453,20 +23066,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "7E182D15AC5A16B65842857C3D6C30C25F313D13",
-    "nickname": "tor107163200202",
-    "address": "107.163.200.202:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "7E1FACD710D304DD05DBCD53709E97750588093F",
@@ -24538,20 +23137,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "7E62815889C4F1F37F75B278FADD5F26B70F7E12",
-    "nickname": "tor107163200144",
-    "address": "107.163.200.144:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "7E6E9A6FDDB8DC7C92F0CFCC3CBE76C29F061799",
     "nickname": "Quintex48",
     "address": "204.8.96.71:443",
@@ -24577,7 +23162,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -24592,7 +23176,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -24839,7 +23422,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -24914,20 +23496,6 @@
     "country": "ba",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "8018B4AE2F7366EF3AD23C57D71CBD89A0FFC1C0",
-    "nickname": "tor107163200170",
-    "address": "107.163.200.170:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "801E7435B320CE81B43B9F91216BDD6381F30202",
@@ -25099,7 +23667,7 @@
   {
     "fingerprint": "80851B33CB0C6760EE0BCF72904F429158903C77",
     "nickname": "europeantgah",
-    "address": "198.167.206.144:9001",
+    "address": "198.167.206.253:9001",
     "flags": [
       "Exit",
       "Running",
@@ -25401,7 +23969,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -25503,21 +24070,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "82B9EFDE709ED6E4A334B40963E727FF27B48592",
-    "nickname": "tor10716320012",
-    "address": "107.163.200.12:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -25715,7 +24267,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -25832,6 +24383,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -26047,6 +24599,23 @@
     "is_guard": true
   },
   {
+    "fingerprint": "84F062F1BBF663D4BA71861AB6AEC74933FE1C2B",
+    "nickname": "lunar5",
+    "address": "203.55.81.1:19005",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Guard",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "fr",
+    "is_exit": true,
+    "is_guard": true
+  },
+  {
     "fingerprint": "85082CD18CF6C931968105DFFFDDE82EBC4C9AF8",
     "nickname": "beacon",
     "address": "150.40.126.115:9001",
@@ -26125,6 +24694,20 @@
       "Valid"
     ],
     "country": "us",
+    "is_exit": true,
+    "is_guard": false
+  },
+  {
+    "fingerprint": "859C9EC804001774F1983D8E55E5B19129739AF4",
+    "nickname": "e2bfe70cc1",
+    "address": "185.186.76.110:9001",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Valid"
+    ],
+    "country": "ch",
     "is_exit": true,
     "is_guard": false
   },
@@ -26292,7 +24875,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -26316,6 +24898,21 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "8678C629D35E2CA6A0D1A3D3F4C5F56134F5EB9A",
+    "nickname": "artikel10ber38",
+    "address": "185.220.101.10:9002",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "8688651687967728B8DBAD606734F1591BEAD455",
@@ -26492,20 +25089,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "878711CFEDD85B95D71F63467D31934D799B4B85",
-    "nickname": "tor1071632003",
-    "address": "107.163.200.3:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "87BD879AF155046016664FEBF38F69BDC1816B6E",
     "nickname": "Quintex291",
     "address": "204.8.96.180:445",
@@ -26530,6 +25113,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -26538,7 +25122,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "87D6CA3D1D608AF351DFB35C982F893D766EB766",
@@ -26557,20 +25141,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "87DAE586D63C7849135866744A148BD49FEDD76B",
-    "nickname": "tor10716320058",
-    "address": "107.163.200.58:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "87E1475430F00544872D7D83D191CF7EB6752660",
@@ -26978,6 +25548,8 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -27058,7 +25630,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -27067,7 +25638,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "8A63E4CC86E4AFF54E07AF9D2340DFDFB8674312",
@@ -27208,20 +25779,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "8AE7B6F69CD6F01B664534C4F5879F7478BC781A",
-    "nickname": "tor10716320087",
-    "address": "107.163.200.87:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "8AE92FADB9EE2C47461EE92847218ED467BCFBD8",
     "nickname": "NTH143R8",
     "address": "192.42.116.143:9007",
@@ -27262,7 +25819,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -27356,20 +25912,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "8B8A38F9B185F3939B132A36A696B00B3D4A2316",
-    "nickname": "tor107163200204",
-    "address": "107.163.200.204:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "8B9518BA9C542604E94E3DC4ADAB47AED7646474",
     "nickname": "Quintex539",
     "address": "204.8.96.88:448",
@@ -27401,20 +25943,6 @@
       "Valid"
     ],
     "country": "se",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "8BD7A01D9AC03F6C0A48BBEC1AB04512A9109CF7",
-    "nickname": "tor107163200210",
-    "address": "107.163.200.210:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -27538,9 +26066,7 @@
     "address": "134.209.157.140:9002",
     "flags": [
       "Exit",
-      "Fast",
       "Running",
-      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -27579,16 +26105,17 @@
     "is_guard": false
   },
   {
-    "fingerprint": "8C817BF1EDFB5AD9C91991D000A1F662D79B6FF0",
-    "nickname": "tor10716320016",
-    "address": "107.163.200.16:9001",
+    "fingerprint": "8C76967C2791E2709135846F172ED74AFA3C260E",
+    "nickname": "artikel10ber39",
+    "address": "185.220.101.10:9003",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
-      "V2Dir",
+      "Stable",
       "Valid"
     ],
-    "country": "us",
+    "country": "de",
     "is_exit": true,
     "is_guard": false
   },
@@ -27600,6 +26127,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -27859,20 +26387,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "8DDDB7A235558FA1442951280FCF16E5C10986CB",
-    "nickname": "tor107163200186",
-    "address": "107.163.200.186:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "8DEA894A93865C1DACC874B0B2340096417EDDB2",
     "nickname": "gfguihgrudifhguih",
     "address": "185.11.139.198:9001",
@@ -27907,20 +26421,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "8E0A915F9BB204BCAEA40F3A4CF7FDE8D2AAE850",
-    "nickname": "tor107163200104",
-    "address": "107.163.200.104:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "8E0F24062F440B4459E0AA5A6A501DAE78425516",
@@ -28277,7 +26777,6 @@
     "address": "194.55.167.14:443",
     "flags": [
       "Exit",
-      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -28316,20 +26815,6 @@
       "Valid"
     ],
     "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "905A3273F6FBCB7AD7264C3AA47443948DFDD2EB",
-    "nickname": "tor10716320050",
-    "address": "107.163.200.50:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -28557,6 +27042,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -28565,7 +27051,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "9253649642C6116B417BFD622C84A7E416491445",
@@ -28573,6 +27059,7 @@
     "address": "156.229.120.249:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -28687,20 +27174,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "92C35596B5AED23E3ADF1A984FA083FA8069C53B",
-    "nickname": "tor107163200127",
-    "address": "107.163.200.127:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "92C44707ECD68084CF38623B72633853FECBDC67",
     "nickname": "Quetzalcoatl",
     "address": "185.207.107.130:9100",
@@ -28801,20 +27274,6 @@
     "country": "no",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "930D758D5D98C40780EA9A9EDCDC042539B99D7C",
-    "nickname": "tor10716320021",
-    "address": "107.163.200.21:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "9314BD9503B9014261A65C221D77E57389DBCCC1",
@@ -28994,7 +27453,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -29412,20 +27870,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "953743653E1FC529C6AE98B75D80F8AAAF1CC636",
-    "nickname": "tor107163200105",
-    "address": "107.163.200.105:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "956DD3A5384E2076B88872E23C4864809337C304",
     "nickname": "NTH117R3",
     "address": "192.42.116.117:9002",
@@ -29689,7 +28133,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -29855,7 +28298,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -29937,6 +28379,7 @@
       "Fast",
       "Running",
       "Stable",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -30040,6 +28483,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -30048,7 +28492,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "987CFC56FD7BE2B940B91D087C88F82386453663",
@@ -30090,7 +28534,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -30133,20 +28576,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "9915922556D35C5CF34773FC645C05488BBEE2C2",
-    "nickname": "tor10716320088",
-    "address": "107.163.200.88:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "992127C6C1493B4FF5FA37837FDF46F9293437FD",
     "nickname": "Quintex261",
     "address": "204.8.96.150:445",
@@ -30187,8 +28616,6 @@
     "address": "108.61.189.136:443",
     "flags": [
       "Exit",
-      "Fast",
-      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -30295,7 +28722,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -30343,6 +28769,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -30351,7 +28778,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "999B22158336F98480403E3EB8A1931EFCF5C3EB",
@@ -30361,7 +28788,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "ro",
@@ -30504,6 +28930,7 @@
       "Fast",
       "Running",
       "Stable",
+      "StaleDesc",
       "Valid"
     ],
     "country": "de",
@@ -30517,20 +28944,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "9A4F0ED575C4591E055BE7F5155F4774CC28C91E",
-    "nickname": "tor107163200251",
-    "address": "107.163.200.251:9001",
-    "flags": [
-      "Exit",
       "Running",
       "V2Dir",
       "Valid"
@@ -30777,20 +29190,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "9B414FE9025E47AD45A23BD7F082BBDD5D803D2A",
-    "nickname": "tor107163200248",
-    "address": "107.163.200.248:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "9B420B78CC80F58E818503B1C32D2AB29E4DB3BF",
     "nickname": "Quintex566",
     "address": "204.8.96.155:448",
@@ -31008,7 +29407,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -31032,20 +29430,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "9CEE81CCD35E1F39E69626A0162FD53597A6CA56",
-    "nickname": "tor10716320092",
-    "address": "107.163.200.92:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "9CF906C179A29A1BEB1E04DC201252D1BFFECE3D",
@@ -31073,7 +29457,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -31139,6 +29522,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -31178,20 +29562,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "9DE3444C3F1C522D3D268D172834E8EB162EF029",
-    "nickname": "tor10716320098",
-    "address": "107.163.200.98:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "9DEA7B6531B446EA1AB9089EB59F04E75C524FC5",
@@ -31374,7 +29744,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -31604,7 +29973,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -31617,6 +29985,7 @@
     "address": "156.229.120.73:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -31718,7 +30087,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "Running",
       "Stable",
       "V2Dir",
@@ -31726,7 +30094,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "A0C47021EDD48B6B0DA1EEC9E8A6642154EC7585",
@@ -32516,20 +30884,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "A4D9475C93D7D8C8E180437A93F526672E146B6E",
-    "nickname": "tor10716320061",
-    "address": "107.163.200.61:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "A4E65F29495ED1111A69A11933E8ECA70B016791",
     "nickname": "dotsrcExit7",
     "address": "185.129.61.7:443",
@@ -32611,20 +30965,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "A534E35F01D0F467B02AC0D4917301F2D9B6E61A",
-    "nickname": "tor10716320071",
-    "address": "107.163.200.71:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "A53C46F5B157DD83366D45A8E99A244934A14C46",
     "nickname": "csailmitexit",
     "address": "128.31.0.13:443",
@@ -32686,6 +31026,7 @@
       "Exit",
       "Fast",
       "Guard",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -32918,6 +31259,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -32926,7 +31268,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "A6F02FAA8C578A22077FBB1F01294C441AE36711",
@@ -32936,7 +31278,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -33011,20 +31352,6 @@
     "country": "nl",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "A76AF52E3C1FF873E2B895FBCDFB460F38F6A370",
-    "nickname": "tor1071632005",
-    "address": "107.163.200.5:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "A78346A01EED3EF66D2BA5E34A96493D1B43C048",
@@ -33151,7 +31478,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -33465,20 +31791,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "A98EA70E28738727611370C0AD40BF4CC4E16BBB",
-    "nickname": "tor107163200116",
-    "address": "107.163.200.116:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "A9AFA933D18CF3EF4D349254FFA3DBB5EE42CA2C",
     "nickname": "speakFreely",
     "address": "37.221.208.71:9001",
@@ -33579,20 +31891,6 @@
     "country": "de",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "AA7AE5485962AEAB93F91827F83107F68372A152",
-    "nickname": "tor107163200240",
-    "address": "107.163.200.240:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "AA7CB24DFEB70C4988116C5A07234DCD4A906E3A",
@@ -33768,6 +32066,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -33776,7 +32075,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "AAFE88ED087F28D098ACCF43773E77349E992E13",
@@ -33833,7 +32132,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -33848,7 +32146,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -33895,7 +32192,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "ro",
@@ -33933,20 +32229,6 @@
     "country": "is",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "AC443798377D321E82A02E3AEF3AB00E70E60C7B",
-    "nickname": "tor107163200169",
-    "address": "107.163.200.169:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "AC4FF18E82A898EC78E5278E6534F5D0AC841ADB",
@@ -34398,20 +32680,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "AF252F345CEBF49E6F561A621C094A3EB8CDAB09",
-    "nickname": "tor10716320077",
-    "address": "107.163.200.77:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "AF38237720510666872E15F743F0CD8A84F307CC",
     "nickname": "NTH13R8",
     "address": "192.42.116.13:9007",
@@ -34634,7 +32902,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "ro",
@@ -34648,6 +32915,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -34656,7 +32924,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "B0CD9F9B5B60651ADC5919C0F1EAA87DBA1D9249",
@@ -35071,20 +33339,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "B2CC737282737E47C58A2742850783301D9241B3",
-    "nickname": "tor107163200125",
-    "address": "107.163.200.125:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "B2F5E08D49486C41CACAF27D8795F6DF7B9731FE",
     "nickname": "DFRI137",
     "address": "171.25.193.132:9001",
@@ -35159,20 +33413,6 @@
       "Valid"
     ],
     "country": "pl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "B346635446C44B27F246E8AAB9985D73C122AFBE",
-    "nickname": "tor107163200244",
-    "address": "107.163.200.244:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -35282,7 +33522,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -35306,20 +33545,6 @@
     "country": "nl",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "B49A9F5164DA5FFF11EDE7A143EB79B1191A7082",
-    "nickname": "tor107163200191",
-    "address": "107.163.200.191:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "B4A357C1BB75E1B3495004BB3CB2DAB48FDB6B4F",
@@ -35414,20 +33639,6 @@
       "Valid"
     ],
     "country": "de",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "B52A75061BE7A5EAF2BBD3C39C3EA54E99553F85",
-    "nickname": "tor107163200151",
-    "address": "107.163.200.151:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -35715,20 +33926,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "B7BDA41F44CB726C57E11908512C41E2583F914F",
-    "nickname": "tor107163200185",
-    "address": "107.163.200.185:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "B7E023B9F43D52283A0461151CE9617FF3ABEF9F",
     "nickname": "bauruine",
     "address": "193.200.229.243:9443",
@@ -35886,20 +34083,6 @@
       "Fast",
       "Running",
       "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "B8957F81868C3BD449B006C312B18B004D515B4A",
-    "nickname": "tor107163200254",
-    "address": "107.163.200.254:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -36210,37 +34393,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": true
-  },
-  {
-    "fingerprint": "BA4459914754049241BD382486D696F8BB2DA52A",
-    "nickname": "tor107163200184",
-    "address": "107.163.200.184:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "BA7EDBCB534A0CBCD654FCE2BAA135A0B28B9EB1",
-    "nickname": "tor10716320066",
-    "address": "107.163.200.66:9001",
-    "flags": [
-      "Exit",
       "Running",
       "V2Dir",
       "Valid"
@@ -36303,6 +34455,7 @@
     "address": "156.229.120.60:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -36548,6 +34701,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -36823,20 +34977,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "BDF06593F2A62A6C9FCDCBDD314B66B20153632A",
-    "nickname": "tor1071632009",
-    "address": "107.163.200.9:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "BE0AC3B6692085308CA766F9E03736D1CAAED6F3",
     "nickname": "chilli",
     "address": "109.70.100.2:9001",
@@ -36954,21 +35094,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "BF68B95FB5015F2EEE04076EED408A98010ACE85",
-    "nickname": "tor107163200252",
-    "address": "107.163.200.252:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -36999,20 +35124,7 @@
     "address": "156.229.120.141:443",
     "flags": [
       "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "BF853DE9BEE6C210EFF589BB8091DCD7E3D89F49",
-    "nickname": "tor107163200110",
-    "address": "107.163.200.110:9001",
-    "flags": [
-      "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -37029,7 +35141,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -37078,20 +35189,6 @@
       "Valid"
     ],
     "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "BFD26346AB44A83909B3BC0B80A6989DC120ECA8",
-    "nickname": "tor107163200146",
-    "address": "107.163.200.146:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -37508,20 +35605,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "C140ADC6C00AAAACFE6D28973D02963DB2CFF61C",
-    "nickname": "tor10716320053",
-    "address": "107.163.200.53:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "C15A7C3377F5D3F70F0286F23DE7B07F5A9D4C0E",
     "nickname": "Quintex155",
     "address": "204.8.96.144:444",
@@ -37682,6 +35765,7 @@
     "address": "156.229.120.134:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -37716,7 +35800,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -37750,20 +35833,6 @@
       "Valid"
     ],
     "country": "at",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "C28CDDD821A6FD87ACA87862208494001F185FFD",
-    "nickname": "tor107163200195",
-    "address": "107.163.200.195:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -37956,20 +36025,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "C3F8E51B547767156D9204C328AC0B8BD8A5927F",
-    "nickname": "tor107163200137",
-    "address": "107.163.200.137:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "C4019EC5FBDB0401072599BC34E6FECD5F26692D",
     "nickname": "artikel10ber23",
     "address": "185.220.101.6:9003",
@@ -38003,20 +36058,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "C4860B29CBAB4064CC3935E8BEFCA627036FD826",
-    "nickname": "tor107163200164",
-    "address": "107.163.200.164:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "C488515F63402637AA1834F7891AB6C293DF1B5C",
     "nickname": "socket1717",
     "address": "112.145.239.76:9002",
@@ -38030,20 +36071,6 @@
       "Valid"
     ],
     "country": "kr",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "C4957C2AA878EDF00D4B76B1B3B8E5F62480F680",
-    "nickname": "tor10716320097",
-    "address": "107.163.200.97:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -38245,34 +36272,6 @@
       "Valid"
     ],
     "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "C60264D8E7A810A9F58739F6C235E196FF529FA1",
-    "nickname": "tor107163200241",
-    "address": "107.163.200.241:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "C62B0FA433C0C58C4A46E044AA634C8C1812EDDA",
-    "nickname": "tor10716320082",
-    "address": "107.163.200.82:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -38955,20 +36954,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "C9ED329DCC4DAF667FC03D84F485AAA439CD70E8",
-    "nickname": "tor10716320041",
-    "address": "107.163.200.41:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "CA0AF0AB03DD75E83FC9344566989642E3D5E433",
     "nickname": "jetplume36",
     "address": "195.88.74.206:443",
@@ -38991,7 +36976,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -39006,7 +36990,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -39150,20 +37133,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "CAC6501675363404F45E63732085C3DAA74E7489",
-    "nickname": "tor107163200109",
-    "address": "107.163.200.109:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "CAE6CE37E40DF5AA866697EF6BB2DCE0DA58DDF2",
     "nickname": "hnlexit1",
     "address": "141.239.158.222:3443",
@@ -39221,7 +37190,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -39331,20 +37299,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "CBA3A4236DDD59798AF162D12D4D6993D052D006",
-    "nickname": "tor10716320046",
-    "address": "107.163.200.46:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "CBADEDA0DECBD9961A87B74449E8C9958A681F1A",
@@ -39634,7 +37588,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -39697,7 +37650,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -39926,20 +37878,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "CDD096CF317C8B927790BAAD960CCC1D28788720",
-    "nickname": "tor10716320031",
-    "address": "107.163.200.31:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "CDD46EDB5FFC0AB03D985179DA28DC36A47CF088",
     "nickname": "Quintex186",
     "address": "204.8.96.175:444",
@@ -40034,7 +37972,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -40250,7 +38187,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -40259,7 +38195,7 @@
     ],
     "country": "se",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "CF82C9B54DE9767A301DFB8B226A6FE8BB28FF38",
@@ -40309,20 +38245,6 @@
       "Valid"
     ],
     "country": "se",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "CF9B2E8E5D3AFC6B33B0C7F93C0D1C44EDA48176",
-    "nickname": "tor107163200208",
-    "address": "107.163.200.208:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -40381,20 +38303,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "CFF938AB0A2DADF10479D179078C73703E6CFD5E",
-    "nickname": "tor10716320032",
-    "address": "107.163.200.32:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "D00795330D77C75344C54FB8800531FAB3C40FBE",
     "nickname": "ForPrivacyNET",
     "address": "104.244.77.208:443",
@@ -40420,7 +38328,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -40471,7 +38378,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -40526,20 +38432,6 @@
       "Valid"
     ],
     "country": "de",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "D0338F3DFAA091FDEAA0CC1F706706C85F08486D",
-    "nickname": "tor10716320055",
-    "address": "107.163.200.55:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -40673,20 +38565,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "D0C1D74458A312419ACD5081CBB6EC3D288691DB",
-    "nickname": "tor107163200234",
-    "address": "107.163.200.234:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "D0CAA33153AACC69D54D6A318592E1F05DF5213A",
     "nickname": "ZackMorris",
     "address": "178.218.144.96:8443",
@@ -40760,7 +38638,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -40821,11 +38698,28 @@
     "address": "156.229.120.81:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
     ],
     "country": "us",
+    "is_exit": true,
+    "is_guard": false
+  },
+  {
+    "fingerprint": "D16D19ED2A8570242708BDABFDFCD7B9E484C8B0",
+    "nickname": "LocalenbyCAExit",
+    "address": "172.105.20.12:443",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "ca",
     "is_exit": true,
     "is_guard": false
   },
@@ -41114,20 +39008,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "D3AEA49474111397364E0041E659BF3D7EBC94DE",
-    "nickname": "tor107163200152",
-    "address": "107.163.200.152:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "D3AEE6D190D87B0B3FA6AD4B3445CE7BD8F36497",
     "nickname": "ARFExit1",
     "address": "142.254.112.221:9001",
@@ -41173,20 +39053,6 @@
       "Valid"
     ],
     "country": "at",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "D40CFF89D41DA743D8B4DB4F8B284BC34B4361D8",
-    "nickname": "tor107163200161",
-    "address": "107.163.200.161:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -41399,7 +39265,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -41453,20 +39318,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "D59EA8297116C7E7A0258588776AEE78008C0ED1",
-    "nickname": "tor10716320025",
-    "address": "107.163.200.25:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "D5C4D888D80F0D5BE98A672B5E10B78EA5D5D5F2",
@@ -41940,7 +39791,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -42058,6 +39908,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -42066,7 +39917,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "D8B5AC4D536352D8EC434584498DA6EE133D6594",
@@ -42246,7 +40097,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -42297,7 +40147,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -42326,6 +40175,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -42334,7 +40184,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "DA1B8B8D617909902572790CE8BB99DA502C6485",
@@ -42640,20 +40490,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "DB1E48E35CDCE151EAA4413EFA6729C5BE18179C",
-    "nickname": "tor10716320033",
-    "address": "107.163.200.33:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "DB34BE230E764DC7AE86D7CA31F6798766F18546",
     "nickname": "NTH116R3",
     "address": "192.42.116.116:9002",
@@ -42686,20 +40522,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "DB6EB01032444923EFE4264722A74BDF3FB8944F",
-    "nickname": "tor107163200149",
-    "address": "107.163.200.149:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "DB90F153036C350E67D83D248EC937AC421FC9C4",
     "nickname": "DFRI32",
     "address": "171.25.193.20:444",
@@ -42711,20 +40533,6 @@
       "Valid"
     ],
     "country": "se",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "DBB9A98963A1309B69AAF3D5517198A5B3DF48A4",
-    "nickname": "tor10716320079",
-    "address": "107.163.200.79:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -43078,6 +40886,7 @@
     "address": "156.229.120.208:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -43333,7 +41142,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -43479,20 +41287,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "E07AD24612BDF892DF6941373A7EED54E90737DE",
-    "nickname": "tor1071632008",
-    "address": "107.163.200.8:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "E09C16DCA36E7AA7DC1DBE83FC4ECCE3B2DB9E96",
     "nickname": "UnredactedWenliang",
     "address": "23.191.200.123:443",
@@ -43500,21 +41294,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "E0AED9EA5F6C7D0581428F75CD15AD4548FC9B74",
-    "nickname": "tor1071632002",
-    "address": "107.163.200.2:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
       "Valid"
     ],
     "country": "us",
@@ -43621,20 +41400,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "E128B68007D593F9E033B7B11049ED99B33B70D5",
-    "nickname": "tor107163200122",
-    "address": "107.163.200.122:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "E12D52BD3E3A88098EEDD389874D30816801A467",
     "nickname": "artikel10buc18",
     "address": "185.100.87.192:9006",
@@ -43642,7 +41407,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "ro",
@@ -43754,23 +41518,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "E1CB5D07F2918FF2944057B26F5DC45812C4F359",
-    "nickname": "Loki",
-    "address": "65.108.73.62:443",
-    "flags": [
-      "Exit",
-      "Fast",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "fi",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "E1CB7219FFBA377A63D897351CA6C1CFFF34010F",
     "nickname": "Quintex461",
     "address": "204.8.96.150:447",
@@ -43835,20 +41582,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "E20767A72AAD29869E2BB738F9FBCA5E2C4E6BCA",
-    "nickname": "tor10716320070",
-    "address": "107.163.200.70:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "E22694E83DA7BCF30DDAF5780EEF394CD0370CC4",
@@ -43992,7 +41725,6 @@
     "flags": [
       "Exit",
       "Fast",
-      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -44001,7 +41733,7 @@
     ],
     "country": "us",
     "is_exit": true,
-    "is_guard": true
+    "is_guard": false
   },
   {
     "fingerprint": "E29D459210EF256CF23CF87D59768C977CB75798",
@@ -44411,20 +42143,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "E3B217A63BD0214DA3C89607CED432E4B04C89BC",
-    "nickname": "tor107163200230",
-    "address": "107.163.200.230:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "E3DB2E354B883B59E8DC56B3E7A353DDFD457812",
     "nickname": "xmission",
     "address": "166.70.207.2:9001",
@@ -44491,20 +42209,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "E46BE32894152E6C21111312FFF8078159FB5717",
-    "nickname": "tor107163200229",
-    "address": "107.163.200.229:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "E480D577F58E782A5BC4FA6F49A6650E9389302F",
@@ -44636,6 +42340,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -44644,7 +42349,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "E53179B3FCD65F7B40A0E5FE542C81A3A349909F",
@@ -44836,6 +42541,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -44844,7 +42550,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "E626C528760BE73728F8133A6160372678E93E93",
@@ -44872,7 +42578,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -45297,20 +43002,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "E7DB9648B4A65C250CD6C5999818C88C56425E0A",
-    "nickname": "tor107163200211",
-    "address": "107.163.200.211:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "E7F6C1C2FA0B2CD13412206006F6570256F7E368",
     "nickname": "prsv",
     "address": "147.90.235.228:9100",
@@ -45369,7 +43060,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -45671,20 +43361,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "EA0B75DE049B0E1B6C6F7B099496E94E046DBC5A",
-    "nickname": "tor107163200220",
-    "address": "107.163.200.220:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "EA1261951B7706F5E9DFFD65AB0F8EF6D1F5D88B",
     "nickname": "Quintex119",
     "address": "204.8.96.109:444",
@@ -45710,7 +43386,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -46084,6 +43759,7 @@
     "address": "156.229.120.84:443",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -46147,20 +43823,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "EC3A4958D826BB26749E6309515FD1F551862138",
-    "nickname": "tor10716320083",
-    "address": "107.163.200.83:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "EC49C40A2B0B5E2DEF699D3664E033C9E51A6C31",
     "nickname": "swartz",
     "address": "23.129.64.148:443",
@@ -46215,26 +43877,13 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "hu",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "EC5A60AC5EF47A44C90804510A007C0B388961B3",
-    "nickname": "tor107163200250",
-    "address": "107.163.200.250:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -46332,7 +43981,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -46392,20 +44040,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "EDB229CF8376DC62CAE791E148E11E4107036438",
-    "nickname": "tor10716320022",
-    "address": "107.163.200.22:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "EDCDF42475CD60A8EBDFA7CFE64B5006AB9FA783",
@@ -46610,7 +44244,6 @@
     "address": "194.53.137.42:9001",
     "flags": [
       "Exit",
-      "Fast",
       "Running",
       "Stable",
       "V2Dir",
@@ -47003,7 +44636,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -47042,6 +44674,21 @@
     "country": "no",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "F0D26F3DE4547EF0D9572AAFFFC5CF9E9ACAD53E",
+    "nickname": "torexitams05",
+    "address": "45.66.35.25:1984",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "nl",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "F0E4D8C127313C1066B4CBF59CAC2ACDD76250F8",
@@ -47246,20 +44893,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "F1FF0F9F4CA39C3E56A913781569B22FB03B51B5",
-    "nickname": "tor107163200107",
-    "address": "107.163.200.107:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "F21760E63FE2BB45629BB14FCDB0FD677485DAF8",
@@ -47847,7 +45480,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -47873,20 +45505,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "F4F867BFE7215948AA174BA452D03830D906DABC",
-    "nickname": "tor107163200183",
-    "address": "107.163.200.183:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "F50B284AC2DE5AF2B30409F06D4FE7E84EEEF97D",
     "nickname": "adler",
     "address": "109.70.100.13:9004",
@@ -47898,20 +45516,6 @@
       "Valid"
     ],
     "country": "at",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "F510CEB1E0347FAF792859EBA9241EED003A1FA6",
-    "nickname": "tor10716320029",
-    "address": "107.163.200.29:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -47950,20 +45554,6 @@
     "country": "cz",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "F54845363500ADDD14A05E5040B83E4935F4C01E",
-    "nickname": "tor10716320010",
-    "address": "107.163.200.10:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "F55B95108CB1A788E2C157B932A0739EFD50630C",
@@ -48145,20 +45735,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "F66DBEA821C6833736A4D8FBFF527969209E1140",
-    "nickname": "tor107163200140",
-    "address": "107.163.200.140:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "F68E6DF4E7193EC75794112CEDCB8855BA2EECD9",
     "nickname": "6391290208",
     "address": "62.84.172.195:443",
@@ -48273,20 +45849,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "F73026045039ACB17FC866166E37710D8704B6DC",
-    "nickname": "tor107163200156",
-    "address": "107.163.200.156:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "F7447E99EB5CBD4D5EB913EE0E35AC642B5C1EF3",
@@ -48439,20 +46001,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "F84579FA422E8379C995422E2D3E0A92E2153C09",
-    "nickname": "tor107163200213",
-    "address": "107.163.200.213:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "F84791FF4E1D9689B17328B5B0EE6A82B0F04A89",
     "nickname": "artischocke",
     "address": "109.70.100.2:9004",
@@ -48479,20 +46027,6 @@
       "Valid"
     ],
     "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "F850FBD060C3C4EFA618972587483A18B6C07222",
-    "nickname": "tor107163200238",
-    "address": "107.163.200.238:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -48640,20 +46174,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "F968E040CD0590E2AD56774D5EFC8B75A7E17ECC",
-    "nickname": "tor107163200155",
-    "address": "107.163.200.155:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "F96A2CAD47D53D925983DD161BF34645A938CD2E",
     "nickname": "ProbablyVPNcomE01",
     "address": "5.255.118.36:9001",
@@ -48712,7 +46232,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -48934,7 +46453,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -49057,20 +46575,6 @@
       "Valid"
     ],
     "country": "nl",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "FB4FE90DD206DFE805381D438B1728BBB596B5A5",
-    "nickname": "tor107163200200",
-    "address": "107.163.200.200:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
     "is_exit": true,
     "is_guard": false
   },
@@ -49205,6 +46709,20 @@
     "country": "dk",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "FC02D2D0E55D21FD3C2ABEBBFA54606B9FB999ED",
+    "nickname": "savec0in",
+    "address": "45.133.9.43:9001",
+    "flags": [
+      "Exit",
+      "Running",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "FC077C25B8DBB3132D397D7DF03C92BFC14C9D76",
@@ -49360,48 +46878,6 @@
     "is_guard": false
   },
   {
-    "fingerprint": "FCA4380F0A86042518C8395EAF84AB050F13272C",
-    "nickname": "tor10716320091",
-    "address": "107.163.200.91:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "FCC46523F87B5194BA0C326F4378F12F42613498",
-    "nickname": "tor10716320081",
-    "address": "107.163.200.81:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
-    "fingerprint": "FCD875ED965B1A86D339B863A0216466E704ED8A",
-    "nickname": "tor10716320019",
-    "address": "107.163.200.19:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "FCFE24792B8BAE4CBFDB517B4C9F7721F9998FC5",
     "nickname": "Quintex253",
     "address": "204.8.96.142:445",
@@ -49426,7 +46902,9 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -49466,20 +46944,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "FD6664F359729FC44BC3AB48F4F8A1A8BB5E2484",
-    "nickname": "tor107163200231",
-    "address": "107.163.200.231:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "FD6D882D167C02E7FB030B480F7006AC7E5D7C3A",
@@ -49710,7 +47174,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "ro",
@@ -49757,7 +47220,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
@@ -49836,20 +47298,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "FEFFAA5CC6FA215634D329B9CACB5DD3C2550E6A",
-    "nickname": "tor107163200118",
-    "address": "107.163.200.118:9001",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": false
-  },
-  {
     "fingerprint": "FF03BE4E8F9E7E41E2C7D9682CE4D6496FEE0621",
     "nickname": "DareDevil",
     "address": "216.73.159.101:9001",
@@ -49875,7 +47323,6 @@
       "Exit",
       "Fast",
       "Running",
-      "Stable",
       "Valid"
     ],
     "country": "us",
