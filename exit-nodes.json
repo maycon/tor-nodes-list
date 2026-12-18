@@ -59,6 +59,7 @@
     "address": "103.17.154.219:993",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -2476,6 +2477,7 @@
     "address": "103.17.154.209:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -4246,6 +4248,8 @@
     "address": "77.81.247.72:993",
     "flags": [
       "Exit",
+      "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -5487,7 +5491,9 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -6267,6 +6273,7 @@
     "address": "103.17.154.218:993",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -6814,6 +6821,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -6999,6 +7007,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "Valid"
     ],
     "country": "ro",
@@ -7026,6 +7035,7 @@
     "address": "103.17.154.225:993",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -7261,6 +7271,7 @@
     "address": "103.17.154.221:993",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -7386,6 +7397,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -9123,6 +9135,7 @@
     "address": "103.17.154.209:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -9383,6 +9396,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -9895,6 +9909,7 @@
     "address": "103.17.154.223:993",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -9992,6 +10007,22 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "31B155ACC1B3A3E7861D5F7625C90042A88B8E77",
+    "nickname": "scruffy",
+    "address": "84.212.206.202:443",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
+      "V2Dir",
+      "Valid"
+    ],
+    "country": "no",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "31DC5DB002D7DBF051EC6C0704FBC5F7D0B93A2D",
@@ -10972,6 +11003,7 @@
     "address": "103.17.154.220:993",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -11148,6 +11180,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -12229,6 +12262,7 @@
     "address": "103.17.154.219:587",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -12590,7 +12624,6 @@
       "HSDir",
       "Running",
       "Stable",
-      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -12714,6 +12747,7 @@
     "address": "103.17.154.225:587",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -12730,6 +12764,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -13121,6 +13156,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "Valid"
     ],
     "country": "ro",
@@ -13497,6 +13533,7 @@
     "address": "103.17.154.222:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -14325,6 +14362,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -14440,13 +14478,16 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
+      "HSDir",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "4B68EF1915EEB8E1825D31F129F36EF16B98E095",
@@ -14709,7 +14750,6 @@
       "HSDir",
       "Running",
       "Stable",
-      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -14741,6 +14781,7 @@
     "address": "103.17.154.224:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -14964,6 +15005,21 @@
     "country": "se",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "4ED4F531FD9B3E3E33575CE306556414B43E3ED1",
+    "nickname": "artikel10ber114",
+    "address": "185.220.101.29:9002",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "4EE488AC0742BC6B747BB637A5635CE14E877F39",
@@ -16308,6 +16364,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -16741,6 +16798,7 @@
     "address": "103.17.154.198:587",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -18271,6 +18329,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -18457,6 +18516,7 @@
     "address": "103.17.154.218:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -18808,6 +18868,7 @@
     "address": "103.17.154.221:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -19042,24 +19103,6 @@
     "country": "nl",
     "is_exit": true,
     "is_guard": false
-  },
-  {
-    "fingerprint": "61ECD4E839658648F505048FD46840D937AB4A53",
-    "nickname": "Char1zard",
-    "address": "154.38.167.28:9001",
-    "flags": [
-      "Exit",
-      "Fast",
-      "Guard",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": true
   },
   {
     "fingerprint": "6234D9940D0503A5877C5C85328E2D64011E097E",
@@ -19820,6 +19863,7 @@
     "address": "103.17.154.223:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -20172,6 +20216,7 @@
     "address": "103.17.154.220:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -21024,6 +21069,7 @@
     "address": "103.17.154.223:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -21387,6 +21433,21 @@
     "country": "de",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "6E3DD22CF40499F67CCADC5C024397748C0E63B4",
+    "nickname": "artikel10ber34",
+    "address": "185.220.101.9:9002",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "6E947280DEE31FB276BB3C20B74F8552751ABB3C",
@@ -21966,6 +22027,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -23342,24 +23404,6 @@
     "is_guard": true
   },
   {
-    "fingerprint": "78C7C299DB4C4BD119A22B87B57D5AF5F3741A79",
-    "nickname": "cmutornode",
-    "address": "204.194.29.4:9001",
-    "flags": [
-      "Exit",
-      "Fast",
-      "Guard",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "us",
-    "is_exit": true,
-    "is_guard": true
-  },
-  {
     "fingerprint": "78F5032981B27981C6BD93287D18E2CBFEE2CF96",
     "nickname": "hazardbrain",
     "address": "212.86.121.139:8443",
@@ -24281,6 +24325,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -24415,6 +24460,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -24561,6 +24607,7 @@
     "address": "103.17.154.225:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -26175,6 +26222,21 @@
     "is_guard": false
   },
   {
+    "fingerprint": "85D5976EAA9EEDC43737209A80678A245145F806",
+    "nickname": "artikel10ber115",
+    "address": "185.220.101.29:9003",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
+  },
+  {
     "fingerprint": "85FA2F5A6B85EC706C90E31B68C57BFD13F1B355",
     "nickname": "mentoreth12",
     "address": "5.2.69.84:9001",
@@ -26259,6 +26321,21 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "8678C629D35E2CA6A0D1A3D3F4C5F56134F5EB9A",
+    "nickname": "artikel10ber38",
+    "address": "185.220.101.10:9002",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "8688651687967728B8DBAD606734F1591BEAD455",
@@ -27828,6 +27905,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -28032,6 +28110,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -28242,6 +28321,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -29584,6 +29664,8 @@
     "address": "136.244.111.163:443",
     "flags": [
       "Exit",
+      "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -30396,6 +30478,7 @@
     "address": "103.17.154.224:993",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -31133,6 +31216,7 @@
     "address": "103.17.154.214:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -31300,6 +31384,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "HSDir",
       "Running",
       "Stable",
       "V2Dir",
@@ -31645,6 +31730,7 @@
     "address": "103.17.154.202:587",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -32122,6 +32208,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -32305,6 +32392,7 @@
     "address": "103.17.154.224:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -35366,6 +35454,7 @@
     "address": "103.17.154.222:993",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -35506,6 +35595,7 @@
     "address": "103.17.154.212:587",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -36668,6 +36758,7 @@
     "address": "103.17.154.219:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -37089,6 +37180,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -38328,6 +38420,7 @@
     "address": "103.17.154.218:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -40369,6 +40462,7 @@
     "address": "103.17.154.219:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -42367,6 +42461,7 @@
     "address": "103.17.154.221:587",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -42747,6 +42842,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "Valid"
     ],
     "country": "nl",
@@ -42926,6 +43022,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -44494,6 +44591,7 @@
     "address": "103.17.154.223:587",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -44690,6 +44788,21 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
+  },
+  {
+    "fingerprint": "E532D4BB9D10C717289561E03FACB2BF2F1096FE",
+    "nickname": "artikel10ber33",
+    "address": "185.220.101.9:9001",
+    "flags": [
+      "Exit",
+      "Fast",
+      "Running",
+      "Stable",
+      "Valid"
+    ],
+    "country": "de",
+    "is_exit": true,
+    "is_guard": false
   },
   {
     "fingerprint": "E5418C4C0C57EDF165B61794D9F1236DD330D346",
@@ -46394,6 +46507,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "Valid"
     ],
     "country": "us",
@@ -47220,23 +47334,6 @@
     "country": "rs",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "F163F3E0974A540A32FA1294CDEE7C99F7E04A06",
-    "nickname": "Pia",
-    "address": "5.255.111.52:443",
-    "flags": [
-      "Exit",
-      "Fast",
-      "HSDir",
-      "Running",
-      "Stable",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "nl",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "F16BA552F0B522F094114591ECC65293A1FA9E94",
@@ -48201,6 +48298,7 @@
       "Exit",
       "Fast",
       "Running",
+      "StaleDesc",
       "V2Dir",
       "Valid"
     ],
@@ -48749,6 +48847,7 @@
     "address": "103.17.154.220:995",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -48882,6 +48981,7 @@
     "address": "103.17.154.225:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
@@ -48907,20 +49007,6 @@
     "country": "us",
     "is_exit": true,
     "is_guard": true
-  },
-  {
-    "fingerprint": "FA3C63162C6A61DC404B7529F568FD684E800AA9",
-    "nickname": "MoksedurRahman",
-    "address": "103.166.187.253:443",
-    "flags": [
-      "Exit",
-      "Running",
-      "V2Dir",
-      "Valid"
-    ],
-    "country": "bd",
-    "is_exit": true,
-    "is_guard": false
   },
   {
     "fingerprint": "FA43142FB48DB2730993C094E533D518C53DE03B",
@@ -49144,6 +49230,7 @@
     "flags": [
       "Exit",
       "Fast",
+      "Guard",
       "HSDir",
       "Running",
       "Stable",
@@ -49152,7 +49239,7 @@
     ],
     "country": "nl",
     "is_exit": true,
-    "is_guard": false
+    "is_guard": true
   },
   {
     "fingerprint": "FB6CB5621471A823C79737A765788A50015C81A6",
@@ -49294,6 +49381,7 @@
       "Exit",
       "Fast",
       "Running",
+      "Stable",
       "V2Dir",
       "Valid"
     ],
@@ -50010,6 +50098,7 @@
     "address": "103.17.154.222:465",
     "flags": [
       "Exit",
+      "Fast",
       "Running",
       "V2Dir",
       "Valid"
